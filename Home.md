@@ -1,4 +1,4 @@
-                                     # Welcome to the be-who-you-wanna-be-1 wiki!
+                                     # Welcome to the Lifestyle-Konec Media e-commerce wiki!
 
 
 
